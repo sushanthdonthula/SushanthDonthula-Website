@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sushanth Donthula - ISM Portfolio</title>
+  <meta name="description" content="Personal engineering website and Independent Study and Mentorship (ISM) semiconductor design portfolio for Sushanth Donthula at Lebanon Trail High School.">
+  <meta property="og:title" content="Sushanth Donthula - ISM Portfolio">
+  <meta property="og:description" content="Personal engineering website and Independent Study and Mentorship (ISM) semiconductor design portfolio for Sushanth Donthula.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Bar — 3-Zone Contract: Brand Wordmark | 5 Nav Links | 1 Primary CTA -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-wordmark">Sushanth Donthula</a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#ism-archive" class="nav-link">ISM Archive</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://docs.google.com/document/d/1Jn4t-Z8wJnMjGVhU5VwLE9uo9zRY_hyfdt6i4oxi90c/export?format=pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary header-cta-desktop">Download PDF</a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav class="mobile-nav-list" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#ism-archive" class="mobile-nav-link">ISM Archive</a>
+        <a href="#resume" class="mobile-nav-link">Resume</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+      <a href="https://docs.google.com/document/d/1Jn4t-Z8wJnMjGVhU5VwLE9uo9zRY_hyfdt6i4oxi90c/export?format=pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">Download Resume PDF</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. SPLIT-SCREEN ENGINEERING HERO + FULL-WIDTH PROOF STRIP -->
+    <section id="top" class="section section-hero">
+      <div class="container">
+        <div class="hero-split">
+          <div class="hero-copy">
+            <div>
+              <div class="meta-line">
+                <span>Semiconductor Design</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Electrical Engineering</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Frisco, Texas</span>
+              </div>
+
+              <h1 class="hero-headline">
+                Building reliable hardware from <span class="hero-headline-accent">silicon to systems.</span>
+              </h1>
+
+              <p class="hero-lead">
+                I am Sushanth Donthula, an aspiring electrical and semiconductor engineer at Lebanon Trail High School. My work bridges power MOSFET thermal health monitoring, solar-assisted embedded freight hardware (NYAS Junior Academy), autonomous robotics, and mechanical CAD prototyping.
+              </p>
+
+              <div class="hero-cta-row">
+                <a href="#projects" class="btn btn-primary">Explore Projects</a>
+                <a href="#ism-archive" class="btn btn-secondary">Open ISM Archive</a>
+                <a href="#resume" class="btn btn-ghost">View Resume</a>
+              </div>
+            </div>
+
+            <div class="hero-epigraph">
+              <blockquote>
+                “I fear not the man who has practiced 10,000 kicks once, but I fear the man who has practiced one kick 10,000 times.”
+              </blockquote>
+              <cite>— Bruce Lee</cite>
+            </div>
+          </div>
+
+          <figure class="hero-media">
+            <div class="hero-photo-wrap">
+              <img src="./profile.jpg" alt="Portrait of Sushanth Donthula" class="hero-photo" referrerpolicy="no-referrer" data-fallback-title="Sushanth Donthula">
+            </div>
+            <figcaption class="hero-media-caption">
+              <span class="hero-media-name">Sushanth Donthula</span>
+              <span class="hero-media-school">Lebanon Trail HS · ISM</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Full-Width Verified Quantitative Proof Row -->
+        <div class="proof-strip" aria-label="Key engineering metrics">
+          <div class="proof-cell">
+            <div class="proof-value">10</div>
+            <div class="proof-label">Peer-reviewed ISM semiconductor assessments</div>
+          </div>
+          <div class="proof-cell">
+            <div class="proof-value">700 Wp</div>
+            <div class="proof-label">Solar freight power system modeled for NYAS EcoRoute</div>
+          </div>
+          <div class="proof-cell">
+            <div class="proof-value">26 lb / 5.45 g</div>
+            <div class="proof-label">T6 structural truss failure load verified by statics</div>
+          </div>
+          <div class="proof-cell">
+            <div class="proof-value">100+ hrs</div>
+            <div class="proof-label">Autonomous Arduino robotics build and STEM outreach</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT & ENGINEERING ORIGIN -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">01. Background &amp; Disciplines</p>
+            <h2 class="section-title">Grounded in physics, circuits, and iterative builds</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="prose-block">
+            <p>
+              My interest in lights, batteries, and circuits started at age seven while repairing a refrigerator alongside my dad. Watching how individual electrical and mechanical subsystems worked together sparked a lasting curiosity for how appliances, power electronics, and hardware systems behave under real operating stress.
+            </p>
+            <p>
+              Today at Lebanon Trail High School in Frisco ISD, I focus on mathematics, AP Physics C (Mechanics and Electricity &amp; Magnetism), digital electronics, computer science, and independent semiconductor reliability research through the ISM program. Rather than stopping at theoretical diagrams, I test designs physically—from wiring Arduino robots and load-testing structural trusses to sizing 24-hour winter solar energy budgets.
+            </p>
+
+            <div class="mission-callout">
+              <h3>Mission Statement</h3>
+              <p>
+                My mission is to be a person who upholds the values of honesty, integrity, and responsibility and to passionately work towards building a good product here at ISM.
+              </p>
+            </div>
+          </div>
+
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt class="spec-term">Education</dt>
+              <dd class="spec-detail">
+                <strong>Lebanon Trail High School, Frisco ISD</strong><br>
+                <span class="tabular">August 2024 – Current</span>
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-term">Coursework</dt>
+              <dd class="spec-detail">
+                PLTW Principles of Engineering, Intro to Engineering Design, Digital Electronics, AP Physics 1, AP Physics C: Mechanics, AP Physics C: Electricity &amp; Magnetism, AP Calculus, AP Computer Science A, AP Environmental Science, AP Psychology, AP Seminar, ISM
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-term">Technical Stack</dt>
+              <dd class="spec-detail">
+                Python · Java · Arduino / ESP32 · HTML · PHP · Autodesk Fusion 360 &amp; Inventor · AutoCAD · Tinkercad · QGIS · Miro · IntelliJ IDEA · Data Analysis
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-term">Certifications</dt>
+              <dd class="spec-detail">
+                NASA Open Science Certification · Gemini AI Professional · Claude 101 · Wells Fargo Software Engineering (Forage)
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-term">Honors &amp; Languages</dt>
+              <dd class="spec-detail">
+                Veritas AI Hackathon Distinction Award ($750 Scholarship) · District-Level Chess Champion · Music Pandit Level 1 &amp; 2 (Distinction) · Trilingual (English, Hindi, Telugu)
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FILTERABLE ENGINEERING PROJECTS SHOWCASE -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">02. Engineering Portfolio</p>
+            <h2 class="section-title">Selected hardware, research, and CAD builds</h2>
+            <p class="section-subtitle">
+              Unified across my NYAS Junior Academy team project, Frisco ISD ISM semiconductor research, PLTW engineering coursework, and independent builds. Select any card to inspect specifications and reflections.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="filter-group" role="group" aria-label="Filter projects by discipline">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Builds</button>
+            <button type="button" class="filter-btn" data-filter="hardware" aria-pressed="false">Hardware &amp; Embedded</button>
+            <button type="button" class="filter-btn" data-filter="research" aria-pressed="false">Semiconductors &amp; Research</button>
+            <button type="button" class="filter-btn" data-filter="cad" aria-pressed="false">CAD &amp; Mechanical</button>
+            <button type="button" class="filter-btn" data-filter="software" aria-pressed="false">Software &amp; Systems</button>
+          </div>
+          <span id="project-count" class="project-count" aria-live="polite">Showing 7 of 7 builds</span>
+        </div>
+
+        <div id="projects-grid" class="bento-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. DEDICATED ISM PORTFOLIO ARCHIVE -->
+    <section id="ism-archive" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">03. Independent Study &amp; Mentorship</p>
+            <h2 class="section-title">ISM Semiconductor Design Archive</h2>
+            <p class="section-subtitle">
+              Complete Frisco ISD ISM documentation covering peer-reviewed power electronics literature, informational interviews, weekly progress blogs, and mentorship milestones.
+            </p>
+          </div>
+          <a href="https://sites.google.com/d/11w6j264xaWa8BexU5oPVwMT7zfZ4aRUZ/p/12TCvz0B8myxrALjJ5OVn3ZZT4E3pI9M-/edit" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Original Google ISM Site ↗</a>
+        </div>
+
+        <div class="ism-tabs" role="tablist" aria-label="ISM Archive sections">
+          <button type="button" class="ism-tab-btn is-active" role="tab" aria-selected="true" aria-controls="ism-panel-research" data-ism-tab="research">Research Assessments (10)</button>
+          <button type="button" class="ism-tab-btn" role="tab" aria-selected="false" aria-controls="ism-panel-interviews" data-ism-tab="interviews">Primary Sources &amp; Interviews</button>
+          <button type="button" class="ism-tab-btn" role="tab" aria-selected="false" aria-controls="ism-panel-blogs" data-ism-tab="blogs">Weekly Blogs (7)</button>
+          <button type="button" class="ism-tab-btn" role="tab" aria-selected="false" aria-controls="ism-panel-overview" data-ism-tab="overview">About ISM, Mentor &amp; Milestones</button>
+        </div>
+
+        <!-- TAB 1: RESEARCH ASSESSMENTS (#1 - #10) -->
+        <div id="ism-panel-research" class="ism-panel is-active" role="tabpanel">
+          <div class="archive-list">
+            <!-- Assessment #10 -->
+            <article class="archive-item">
+              <div class="archive-item-head">
+                <h3>Assessment #10: Calibration-Based Electrical Estimation of Transient Self-Heating in Power FETs</h3>
+              </div>
+              <div class="meta-line">
+                <span class="tabular">12/02/2026</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Electrical Engineering – Semiconductor Reliability and Thermal Monitoring</span>
+              </div>
+              <div class="archive-links">
+                <a href="https://kami.app/f2M-Kys-zrW-ben" target="_blank" rel="noopener noreferrer" class="text-link">View Kami Annotations ↗</a>
+                <a href="https://doi.org/10.3390/electronics15214994" target="_blank" rel="noopener noreferrer" class="text-link">View Source Paper (DOI) ↗</a>
+              </div>
+              <p>Analyzed Sagong’s calibration-based pulsed I-V method on packaged 650 V Si super-junction and SiC cascode FETs using a Keysight B1506A analyzer. By calibrating drain current from 25 °C to 125 °C and referencing a 60 μs pulse, Sagong derives a power-normalized transient thermal metric—Z<sub>th,elec</sub>(t<sub>p</sub>) = ΔT<sub>est</sub>(t<sub>p</sub>) / P(t<sub>p</sub>)—whose upward trend across 60–1000 μs aligns with independent Siemens T3STER measurements.</p>
+              <details class="analysis-details">
+                <summary>Read Full Analysis &amp; ISM Connection</summary>
+                <div class="analysis-body">
+                  <div class="citation-box"><strong>MLA Citation:</strong> Sagong, Hyunchul. "Calibration-Based Electrical Estimation of Transient Self-Heating in Packaged Si and SiC Power FETs Using Pulsed I-V Measurements." <em>Electronics</em>, vol. 15, no. 21, 2026, article 4994, https://doi.org/10.3390/electronics15214994.</div>
+                  <p><strong>Critique &amp; Limitations:</strong> Tested only two healthy devices, leaving vendor variation and aging detection unverified. Pulses of 60–1000 μs capture die-level heating but are too short to probe slower outer thermal-path layers (solder, thermal paste, heatsink). Lab-grade Keysight B1506A hardware also does not prove resilience on a low-cost ESP32 setup.</p>
+                  <p><strong>Application to My ISM Project:</strong> I will adapt Sagong’s post-settling differential reference (t<sub>ref</sub>) and power-normalization formula to my silicon MOSFET body-diode cooling curve over tens of milliseconds to several seconds, allowing my ESP32 system to distinguish thermal-path degradation from higher electrical loads.</p>
+                </div>
+              </details>
+            </article>
+
+            <!-- Assessment #9 -->
+            <article class="archive-item">
+              <div class="archive-item-head">
+                <h3>Assessment #9: Dynamic Thermal Network Parameter Updating for IGBT Digital Twins</h3>
+              </div>
+              <div class="meta-line">
+                <span class="tabular">11/20/2026</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Electrical Engineering – Semiconductor Reliability and Thermal Monitoring</span>
+              </div>
+              <div class="archive-links">
+                <span class="meta-line">Annotated Article: Submitted as PDF</span>
+                <a href="https://doi.org/10.3390/en19132999" target="_blank" rel="noopener noreferrer" class="text-link">View Source Paper (DOI) ↗</a>
+              </div>
+              <p>Examined Shen et al.’s FEA-initialized Cauer thermal network using recursive least squares (RLS) and pre-computed sensitivity lookup tables to update thermal resistances during operation. Unlike Foster networks, Cauer layers map to physical layers (chip, solder, substrate, heatsink), achieving 3.2% (IGBT) and 4.5% (diode) error during a simulated 50% solder-resistance increase—outperforming dual Kalman filtering and particle swarm optimization.</p>
+              <details class="analysis-details">
+                <summary>Read Full Analysis &amp; ISM Connection</summary>
+                <div class="analysis-body">
+                  <div class="citation-box"><strong>MLA Citation:</strong> Shen, Jiapeng, et al. "Dynamic Thermal Network Parameter Updating Strategy for IGBT Full-Bridge Modules in Digital Twin Applications." <em>Energies</em>, vol. 19, no. 13, 2026, article 2999, https://doi.org/10.3390/en19132999.</div>
+                  <p><strong>Critique &amp; Limitations:</strong> All results are purely simulated with zero measurement noise and an abrupt 50% step change rather than gradual solder fatigue. The paper omits physical hardware validation, switching-transient delays during cooling-curve calibration, and branch-specific thermal coupling, and relies on healthy-device power-loss lookup tables.</p>
+                  <p><strong>Application to My ISM Project:</strong> Guides the software architecture for my ESP32 monitor: a lightweight 4-stage Cauer model (die, die attach, package, cooling) running RLS updates alongside a static healthy baseline so divergence in die-attach resistance triggers an alert—tested with noisy readings and restricted-airflow cooling faults.</p>
+                </div>
+              </details>
+            </article>
+
+            <!-- Assessment #8 -->
+            <article class="archive-item">
+              <div class="archive-item-head">
+                <h3>Assessment #8: Online Junction Temperature Measurement Using the Body Diode Under Varying Currents</h3>
+              </div>
+              <div class="meta-line">
+                <span class="tabular">11/12/2026</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Electrical Engineering – Semiconductor Reliability and Thermal Monitoring</span>
+              </div>
+              <div class="archive-links">
+                <a href="https://kami.app/6Bn-G6f-hDF-jXZ" target="_blank" rel="noopener noreferrer" class="text-link">View Kami Annotations ↗</a>
+                <a href="https://doi.org/10.3390/en18195045" target="_blank" rel="noopener noreferrer" class="text-link">View Source Paper (DOI) ↗</a>
+              </div>
+              <p>Reviewed Zhu et al.’s method for measuring MOSFET junction temperature via body-diode forward voltage under varying forward currents by time-averaging voltage and current over two periods and fitting the temperature-dependent ideality factor. Across Si (IRF520), SiC, and rad-hard MOSFETs (300–420 K), the corrected method stays within ±2 K (±1 K on silicon), showing that even a &lt;2% shift in ideality factor causes ~7 K error at 420 K if ignored.</p>
+              <details class="analysis-details">
+                <summary>Read Full Analysis &amp; ISM Connection</summary>
+                <div class="analysis-body">
+                  <div class="citation-box"><strong>MLA Citation:</strong> Zhu, Xueli, et al. "Online Junction Temperature Measurement for Power MOSFETs Using the Body Diode Under Varying Forward Currents." <em>Energies</em>, vol. 18, no. 19, 2025, article 5045, https://doi.org/10.3390/en18195045.</div>
+                  <p><strong>Critique &amp; Limitations:</strong> All measurements were conducted at steady state on a lab heating plate with a 16-bit ADC rather than in an active switching converter or 12-bit microcontroller. Sample sizes were undisclosed, the rad-hard accuracy claim (±1.2 K) exceeds its thermal imager’s ±2.0 K accuracy, and gamma irradiation does not replicate thermal-cycling die-attach fatigue.</p>
+                  <p><strong>Application to My ISM Project:</strong> Directly validates my silicon MOSFET body-diode sensing approach and zero-power equilibrium self-calibration. I will test multiple IRF520 units on my ESP32 + external ADC bench to compare single- vs. two-current calibration and test whether a 1 ms integration window suppresses switching ringing.</p>
+                </div>
+              </details>
+            </article>
+
+            <!-- Assessment #7 -->
+            <article class="archive-item">
+              <div class="archive-item-head">
+                <h3>Assessment #7: Electrical Transients &amp; ADC Dynamics in MOSFET Thermal Resistance Measurements</h3>
+              </div>
+              <div class="meta-line">
+                <span class="tabular">11/05/2026</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Thermal Resistance Measurements in Si, SiC, and GaN Power MOSFETs</span>
+              </div>
+              <div class="archive-links">
+                <a href="https://kami.app/UXe-Yti-q15-S6w" target="_blank" rel="noopener noreferrer" class="text-link">View Kami Annotations ↗</a>
+                <a href="https://doi.org/10.3390/s25216691" target="_blank" rel="noopener noreferrer" class="text-link">View Source Paper (DOI) ↗</a>
+              </div>
+              <p>Studied Górecki and Posobkiewicz’s investigation of switching transients and ADC sampling times when measuring thermal resistance using V<sub>GS</sub> as a TSEP across Si, SiC, and GaN MOSFETs. Sampling too early captures electrical ringing while waiting too long introduces junction cooling error; at a 100 μs sampling time with heatsink cooling, relative thermal resistance error was 3.2% for Si versus 19.06% for SiC.</p>
+              <details class="analysis-details">
+                <summary>Read Full Analysis &amp; ISM Connection</summary>
+                <div class="analysis-body">
+                  <div class="citation-box"><strong>MLA Citation:</strong> Górecki, Krzysztof, and Krzysztof Posobkiewicz. "Influence of Electrical Transients and A/D Converter Dynamics on Thermal Resistance Measurements of Power MOSFETs." <em>Sensors</em>, vol. 25, no. 21, 2025, article 6691, https://doi.org/10.3390/s25216691.</div>
+                  <p><strong>Critique &amp; Limitations:</strong> Only three specific transistors were tested using high-resolution lab ADC hardware, and the study used V<sub>GS</sub> rather than body-diode forward voltage. It also focused solely on thermal resistance accuracy without addressing how to separate internal degradation from changes in ambient cooling or electrical load.</p>
+                  <p><strong>Application to My ISM Project:</strong> Measurement timing is just as critical as calibration. I will run a controlled delay-sweep experiment on my silicon MOSFET in body-diode sensing mode under varied power and cooling conditions to identify the stable settling window and validate ESP32 ADC accuracy.</p>
+                </div>
+              </details>
+            </article>
+
+            <!-- Assessment #6 -->
+            <article class="archive-item">
+              <div class="archive-item-head">
+                <h3>Assessment #6: Self-Calibrating TSEP for Junction Temperature &amp; RUL in GaN HEMTs</h3>
+              </div>
+              <div class="meta-line">
+                <span class="tabular">10/22/2026</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Electrical Engineering – Semiconductor Design</span>
+              </div>
+              <div class="archive-links">
+                <a href="https://kami.app/17z-zXr-mje-3gB" target="_blank" rel="noopener noreferrer" class="text-link">View Kami Annotations ↗</a>
+                <a href="https://doi.org/10.3390/nano15141102" target="_blank" rel="noopener noreferrer" class="text-link">View Source Paper (DOI) ↗</a>
+              </div>
+              <p>Analyzed Cui et al.’s self-calibrating temperature-sensitive electrical parameter (TSEP) model using gate leakage current (I<sub>G</sub>) to monitor internal junction temperature (T<sub>j</sub>) in enhancement-mode p-GaN HEMTs (EPC2203). Without recalibration, gate aging shifts I<sub>G</sub> by over 1000% (up to 100 K / 30% error); pairing physical aging models with Failure-in-Time (FIT) analysis reduced estimation error below 1%.</p>
+              <details class="analysis-details">
+                <summary>Read Full Analysis &amp; ISM Connection</summary>
+                <div class="analysis-body">
+                  <div class="citation-box"><strong>MLA Citation:</strong> Cui, Yifan, et al. "Self-Calibrating TSEP for Junction Temperature and RUL Prediction in GaN HEMTs." <em>Nanomaterials</em>, vol. 15, no. 14, 2025, article 1102, https://doi.org/10.3390/nano15141102.</div>
+                  <p><strong>Critique &amp; Limitations:</strong> Experiments relied on a single commercial device (EPC2203) and a custom multiple-pulse test board, limiting reproducibility. HTGB stress testing covered only two temperatures (350 K and 420 K) and three static voltages (8.0–9.0 V) with small samples. Extrapolating a 40+ year MTTF (1.3×10<sup>9</sup> s) from a few thousand seconds of stress and linearly summing gate and channel stress failure rates may miss non-linear compound effects.</p>
+                  <p><strong>Application to My ISM Project:</strong> Demonstrated that thermal health monitoring cannot rely on static lookup tables—dynamic self-calibrating logic is essential to handle aging drift, guiding my goal to simplify these algorithms for an embedded ESP32 or FPGA platform.</p>
+                </div>
+              </details>
+            </article>
+
+            <!-- Assessment #5 -->
+            <article class="archive-item">
+              <div class="archive-item-head">
+                <h3>Assessment #5: Si, Superjunction, SiC &amp; GaN Power MOSFET Technologies</h3>
+              </div>
+              <div class="meta-line">
+                <span class="tabular">10/01/2026</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Electrical Engineering – Power Electronics</span>
+              </div>
+              <div class="archive-links">
+                <a href="https://kami.app/yGm-6Md-RHx-LM5" target="_blank" rel="noopener noreferrer" class="text-link">View Kami Annotations ↗</a>
+                <a href="https://doi.org/10.3390/en15145244" target="_blank" rel="noopener noreferrer" class="text-link">View Source Paper (DOI) ↗</a>
+              </div>
+              <p>Evaluated Prado et al.’s loss model and 91-part commercial database comparing Si, Superjunction (SJ), SiC, and GaN MOSFETs. Highlighted how SiC excels at high power and high-temperature conduction (+50% R<sub>DS(on)</sub> rise from 25 °C to 150 °C vs. +160% for Si) yet suffers a severe switching penalty due to high internal gate resistance (e.g., 26 Ω reducing gate current by ~63% and extending switching overlap ~2.7×).</p>
+              <details class="analysis-details">
+                <summary>Read Full Analysis &amp; ISM Connection</summary>
+                <div class="analysis-body">
+                  <div class="citation-box"><strong>MLA Citation:</strong> Prado, Edemar O., et al. "An Overview about Si, Superjunction, SiC and GaN Power MOSFET Technologies in Power Electronics Applications." <em>Energies</em>, vol. 15, no. 14, 2022, article 5244, https://doi.org/10.3390/en15145244.</div>
+                  <p><strong>Critique &amp; Limitations:</strong> The analytical model was experimentally validated on only three parts up to 150 kHz (GaN was never physically measured) yet extrapolated to 91 datasheet parts up to 500 kHz. It omits parasitic inductance and body-diode reverse-recovery losses, skews heavily toward SiC parts (~45 SiC vs. ~15 GaN), assumes an ideal 25 °C case temperature, and contains minor frequency discrepancies between text and Table 8.</p>
+                  <p><strong>Application to My ISM Project:</strong> Datasheet R<sub>DS(on)</sub> at 25 °C is not enough to choose a device—gate driver current, Kelvin source packages, realistic heatsink thermal resistance, and cost trade-offs (SJ ~3×, SiC/GaN up to 6× Si) all matter. I plan to extend their loss equations with internal gate resistance, heatsink resistance, and reverse recovery, then benchmark against bench measurements.</p>
+                </div>
+              </details>
+            </article>
+
+            <!-- Assessment #4 -->
+            <article class="archive-item">
+              <div class="archive-item-head">
+                <h3><a href="https://docs.google.com/document/d/1Q5blRI1kdVK-iJAMoymCmY4StRfvXSsDOBR3SgIdg5s/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Assessment #4: Numerical Homogenization &amp; Thermal Modeling ↗</a></h3>
+              </div>
+              <div class="archive-links">
+                <a href="https://docs.google.com/document/d/1Q5blRI1kdVK-iJAMoymCmY4StRfvXSsDOBR3SgIdg5s/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-link">Read Assessment Doc ↗</a>
+                <a href="https://kami.app/6pV-G5b-z4L-6nz" target="_blank" rel="noopener noreferrer" class="text-link">View Kami Annotations ↗</a>
+              </div>
+              <p>Explored applying strain-energy equivalence and numerical homogenization to reduce complex 3D finite element models into 2D shell models for computational efficiency. Connected this methodology to potentially optimizing heat distribution and thermal models for IC packaging and semiconductor design.</p>
+            </article>
+
+            <!-- Assessment #3 -->
+            <article class="archive-item">
+              <div class="archive-item-head">
+                <h3><a href="https://docs.google.com/document/d/1sJyZaX67LKGBskr05rUPqeI0RTuuDwWcH_IuaolV6SE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Assessment #3: Advanced Transistor Fabrication (2D FETs) ↗</a></h3>
+              </div>
+              <div class="archive-links">
+                <a href="https://docs.google.com/document/d/1sJyZaX67LKGBskr05rUPqeI0RTuuDwWcH_IuaolV6SE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-link">Read Assessment Doc ↗</a>
+                <a href="https://kami.app/6pV-G5b-z4L-6nz" target="_blank" rel="noopener noreferrer" class="text-link">View Kami Annotations ↗</a>
+              </div>
+              <p>Examined the logistical hurdles (such as contact resistance, doping, and dielectric integration) preventing 2D field effect transistors from replacing silicon in integrated circuits. Highlighted how defect-driven unreliability could alternatively be exploited for neuromorphic computing or chemical sensors.</p>
+            </article>
+
+            <!-- Assessment #2 -->
+            <article class="archive-item">
+              <div class="archive-item-head">
+                <h3><a href="https://docs.google.com/document/d/1nJL6BpNU28CsJhs-dJ1sBbhIY4i5C5d6q1rHwTItrkI/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Assessment #2: Annotated Bibliography — Semiconductor &amp; AI Hardware ↗</a></h3>
+              </div>
+              <div class="archive-links">
+                <a href="https://docs.google.com/document/d/1nJL6BpNU28CsJhs-dJ1sBbhIY4i5C5d6q1rHwTItrkI/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-link">Read Assessment Doc ↗</a>
+              </div>
+              <ul>
+                <li><strong>GaN Power Devices for AI Data Centers:</strong> Evaluated Gallium Nitride (GaN) power converter architectures for thermal density and power efficiency.</li>
+                <li><strong>Theory of Deep Learning:</strong> Studied mathematical frameworks for “learning mechanics” in neural networks across diverse architectures.</li>
+                <li><strong>Lensless Imaging Systems:</strong> Analyzed mask-based computational encoders used to capture visual data without traditional physical lenses.</li>
+                <li><strong>Monolayer WSe2 p-Type FETs:</strong> Examined strain engineering in 2D p-type transistors to boost hole mobility as a potential silicon replacement.</li>
+                <li><strong>Thermal Latch in GaN Multichannel Devices:</strong> Reviewed sub-60-mV/dec switching behavior engineered through micro-fin thermal latching for radiofrequency applications.</li>
+              </ul>
+            </article>
+
+            <!-- Assessment #1 -->
+            <article class="archive-item">
+              <div class="archive-item-head">
+                <h3><a href="https://docs.google.com/document/d/1vQpDfjMH1N7rRZkh9X1ofLb188WDXmaB-KqX7wPqIAI/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Assessment #1: Industry Trends &amp; Future Outlook — AI Data Center Power ↗</a></h3>
+              </div>
+              <div class="archive-links">
+                <a href="https://docs.google.com/document/d/1vQpDfjMH1N7rRZkh9X1ofLb188WDXmaB-KqX7wPqIAI/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-link">Read Assessment Doc ↗</a>
+              </div>
+              <p><strong>AI Data Center Power: Grid Limits Reshape Energy in 2026.</strong> Investigated how global AI energy demands are driving a projected 26% increase in energy consumption. Evaluated hardware bottlenecks, heat dissipation constraints, and the industry shift from monolithic scaling to 2.5D/3D chiplet packaging architectures.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 2: PRIMARY SOURCES & INTERVIEWS -->
+        <div id="ism-panel-interviews" class="ism-panel" role="tabpanel" hidden>
+          <div class="archive-list">
+            <article class="archive-item">
+              <div class="archive-item-head">
+                <h3>Dr. Bilal Akin — University of Texas at Dallas</h3>
+              </div>
+              <div class="meta-line">
+                <span>Informational Interview</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="tabular">November 4, 2026</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Professor, Fellow IEEE — Electrical Engineering Department (Co-Editor in Chief, <em>IEEE Transactions on Vehicular Technology</em>)</span>
+              </div>
+              <div class="archive-links">
+                <a href="https://personal.utdallas.edu/~bilal.akin/" target="_blank" rel="noopener noreferrer" class="text-link">UT Dallas Faculty Profile ↗</a>
+              </div>
+              <p>
+                Spoke with Dr. Bilal Akin, Professor and IEEE Fellow in the Electrical Engineering Department at the University of Texas at Dallas, whose research focuses on power semiconductors, motor drives, reliability testing, and AI-based condition monitoring. He confirmed that a low-cost thermal/condition monitoring system is a strong ISM project idea, while advising that physical degradation testing requires specialized equipment such as a curve tracer and accelerated aging setups. Without lab hardware access, he recommended pivoting to a data-driven early warning system using real experimental temperature and current waveform data.
+              </p>
+
+              <details class="analysis-details" open>
+                <summary>Read Full Interview Takeaways &amp; Project Impact</summary>
+                <div class="analysis-body">
+                  <p><strong>Three Power Semiconductor Failure Modes Discussed:</strong></p>
+                  <ul>
+                    <li><strong>Die-Related (Intrinsic / Channel-Side):</strong> Internal traps and material degradation causing measurable shifts in gate leakage current, on-state resistance, and threshold voltage.</li>
+                    <li><strong>Package &amp; Interface Failures:</strong> Solder-layer cracks, voids, and delamination between the die and package, plus bond-wire lift-offs and cracks that add parasitic resistance and inductance.</li>
+                    <li><strong>Thermal Interface (Paste) Degradation:</strong> Degrading thermal paste between the semiconductor and heatsink restricts heat flow and drives operating temperatures upward.</li>
+                  </ul>
+                  <p><strong>Recommended Early Warning Approach:</strong> Rather than relying only on over-temperature shutdown thresholds, track gradual upward drift in built-in temperature sensors (e.g., an operating range shifting from 30–80 °C to 42–84 °C) alongside deviations in current waveforms to predict failure up to a year in advance for data center converters and motor drives.</p>
+                  <p><strong>Experimental Dataset &amp; Next Steps:</strong> Dr. Akin offered to share experimental data from a 3-phase motor drive (6 power semiconductors across EV, fan, and HVAC compressor scenarios) once cleared for release, capturing heatsink temperature and current across three states: <em>Healthy</em>, <em>10% degradation</em>, and <em>20% degradation (end of life)</em>. My roadmap from this interview is to explore the dataset structure, apply strict 80/20 or 90/10 train/test splits, and benchmark multiple ML classification algorithms to target high-90s accuracy.</p>
+                </div>
+              </details>
+            </article>
+
+            <article class="archive-item">
+              <h3>Mentor Visits</h3>
+              <p><em>Mentor visit reflections (labeled by topic/theme discussed) will be posted during the mentorship semester.</em></p>
+            </article>
+
+            <article class="archive-item">
+              <h3>Observations</h3>
+              <p><em>Field and lab observations (labeled by event observed) will be added as applicable.</em></p>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 3: WEEKLY BLOGS (#7 - #1) -->
+        <div id="ism-panel-blogs" class="ism-panel" role="tabpanel" hidden>
+          <div class="blog-grid">
+            <article class="blog-card is-latest">
+              <div class="meta-line">
+                <span class="tabular">Blog #7</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Posted December 2026</span>
+              </div>
+              <h3>Testing Limits: Exams and Engineering</h3>
+              <p>Recently my academic and non-academic commitments have been extremely busy as I had a number of big assessments and projects due around the same time. With my Calculus AB Unit 4B exam, US History STAAR, Physics pendulum experiment, and SATs on a Saturday, there has hardly been a non-intensive day. Nevertheless, I have successfully worked on both my school and external projects. Within engineering, I successfully tested my T6 truss, which had a mass of 5.45g and could sustain 26lbs before collapse. In addition to this, I also successfully carried out all the manual reaction and member force calculations. I also wrapped up my AP Seminar Individual Written Argument after going through multiple rounds of editing to fix the citations and wording. On Saturday, I worked on the WCTD Hackathon, and I also spent time refining the final presentation and documentation for our New York Academy of Sciences (NYAS) EcoRoute project. Finally, I completed Research Assessment 10 for my Independent Study and Mentorship (ISM) project. This assessment focused on semiconductor junction temperature measurement and thermal monitoring, which gave me a clearer picture of how to measure early thermal degradation in MOSFETs using body diode voltage. Getting through this stretch of tests and deadlines was exhausting, but it feels good to have most of it done. I can now put more focus back into modeling semiconductors, finalizing our NYAS presentation, and continuing my ISM research for the rest of the semester.</p>
+            </article>
+
+            <article class="blog-card">
+              <div class="meta-line">
+                <span class="tabular">Blog #6</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Posted November 2026</span>
+              </div>
+              <h3>Milestones in Motion: Research and Hackathons</h3>
+              <p>My academic and extracurricular workload has increased substantially over the last few weeks as I have had several deadlines come up: the hackathon, summer program applications, and several project milestones due on the 2nd of November. Despite this, I have made a lot of progress on various projects. With my teammate Lin, we are currently working on the WCTD Hack-A-Thon 2026. I am also still participating in the Veritas AI International High School Hackathon. We successfully completed Milestone 3 for the New York Academy of Sciences (NYAS) project, which leaves only the final presentation to prepare for. Finally, I have begun contacting professionals for my Independent Study and Mentorship (ISM) project. I contacted 15 professionals and received one response. As networking requires contacting many people, I will be contacting a substantial amount of people this week. My goal is to contact at least 100 industry professionals and academics. I have begun working on my research proposal. This project is looking to create an affordable self-calibrating thermal health monitoring system for power semiconductors such as MOSFETs. This project aims to create an affordable, high-precision alternative to temperature alarms by detecting early signs of thermal degradation. Last week I had a short break to San Antonio. Taking a break from my busy schedule to explore the city gave me a good mental break and allowed me to have a new perspective when returning to my projects. I can now return to modeling semiconductors, completing my hackathon project, and increasing my mentorship outreach for the rest of the semester.</p>
+            </article>
+
+            <article class="blog-card">
+              <div class="meta-line">
+                <span class="tabular">Blog #5</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Posted November 2026</span>
+              </div>
+              <h3>Accelerating Research &amp; Hackathon Sprints</h3>
+              <p>Disrupting the fast and heavy timeline of junior year, the last few weeks were rather slow. I think this is due to many high school students’ (and even my) extracurriculars, hackathons, and summer program applications being due on the same day, November 2nd. This made it feel like a very repetitive and extended period of time. Personally, I am doing the WCTD Hack-A-Thon 2026 with my friend Lin; we decided to form a team and participate in the hackathon. I am also doing the Veritas AI International High School Hackathon with another friend. On the same page, I completed Milestone 2 of my NYAS project and it turned out very well. Within ISM, I currently have reached out to 15 people for interviews and I got one response; this is expected since I have only sent out a small amount of emails. I plan to reach out to more individuals this week and my target is to reach out to at least 100 people by the end of this week. Another important thing we did last week was that we started on our original work proposal, and I figured out how to focus my research around developing a low-cost, self-calibrating thermal health monitoring system for power semiconductors, such as MOSFETs. The main goal of my project is to create an affordable monitoring system that can detect thermal degradation in a much more reliable way than a conventional monitoring system like a temperature alarm.</p>
+            </article>
+
+            <article class="blog-card">
+              <div class="meta-line">
+                <span class="tabular">Blog #4</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Posted October 2026</span>
+              </div>
+              <h3>Networking, Knowledge, and Next Steps: My ISM Symposium Experience</h3>
+              <p>The last few weeks were packed with a lot of fun, big events, and one major event I could recount was the ISM symposium, where I could meet many students with aspirations and professionals with a lot of experience working in their field. Thinking back, I gained a lot from that experience as meeting new people helped me learn about what they are doing and how they plan to complete their projects in ISM and careers in the future. From one of the professional interviews, I learned the cold hard truth about recruiters: they only spend about 20 seconds looking at your resume, and you should try packing your high-value achievements, skills, and awards at the top because you leave a strong impression to continue reading your resume or even be placed in the “priority” resume list. I plan to incorporate these changes on my resume as this can improve my chances of getting into anything I apply to. Another thing I learned from the professional interviews was that the engineering department had a lot of “weed out” classes where the purpose of the class was to reduce the number of students in that department; the professional told me to do some background research about these classes in my target school and prepare thoroughly for them so that I succeed in college. This is one of the many things I learned from the symposium. Beyond learning from professionals, I shared contact information through my business card with other students in the ISM symposium so that I can improve my network and build more professional connections. Overall, these last few weeks were fun and I will always look back to them in the future.</p>
+            </article>
+
+            <article class="blog-card">
+              <div class="meta-line">
+                <span class="tabular">Blog #3</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Posted October 2026</span>
+              </div>
+              <h3>Blueprint for a Busy Week</h3>
+              <p>The last two weeks have been packed with communication, extensive planning, studying for tests, and meeting deadlines. During this recent weekend, I spent 15 minutes on planning—unusual compared to my usual 5 minutes—which reflects the heavy load of tasks I had to organize. In ISM, we practiced our communication and interviewing skills through mock interviews with peers to prepare for the upcoming professional symposium. With the PSAT and end-of-quarter tests, the schedule has been fast-paced and stressful, but things will soon level off to allow time for reflection and learning from mistakes. Outside of academics, I focused on extracurriculars by checking on hackathons, scheduling meetings, assigning roles in my NYAS team, and practicing chess. Overall, this period offers valuable opportunities to work hard and succeed.</p>
+            </article>
+
+            <article class="blog-card">
+              <div class="meta-line">
+                <span class="tabular">Blog #2</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Posted September 2026</span>
+              </div>
+              <h3>Challenging Weeks, Meaningful Wins</h3>
+              <p>The past two weeks were fast-paced and demanding due to a heavy exam workload. From my presentations, I learned to pace my speaking, control vocal modulation, and use deliberate pauses rather than verbal fillers. Outside of class, I finalized my portfolio website and narrowed down my target subfields in semiconductor manufacturing. Additionally, I was accepted into the New York Academy of Sciences (NYAS) Junior Academy, where I look forward to collaborating on STEM team projects.</p>
+            </article>
+
+            <article class="blog-card">
+              <div class="meta-line">
+                <span class="tabular">Blog #1</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Posted September 2026</span>
+              </div>
+              <h3>Tumultuous Course</h3>
+              <p>Facing a surprisingly difficult physics test challenged my initial expectations and triggered anxiety about academic performance. Reflecting on this experience led me to explore Stoicism, which emphasizes grounding oneself, accepting reality, and maintaining emotional self-control. Applying stoic principles provides a structured perspective for handling complex challenges both academically and in everyday life.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 4: ABOUT ISM, MENTOR & MILESTONES -->
+        <div id="ism-panel-overview" class="ism-panel" role="tabpanel" hidden>
+          <div class="ism-overview-grid">
+            <div class="archive-item">
+              <h3>About the Frisco ISD ISM Program</h3>
+              <p style="margin-top: 12px;">
+                Frisco ISD’s Independent Study and Mentorship (ISM) program is a rigorous course for which high-achieving students apply, interview, and earn recommendations during their junior or senior year. Students focus their study on a self-selected career topic, conducting professional interviews and developing an extensive research portfolio.
+              </p>
+              <p style="margin-top: 12px;">
+                Throughout the course, students refine time management, public speaking, research, and soft skills. During the spring semester, students collaborate with a professional mentor in their field of interest to gain real-world experience and build an advanced final product presented in May.
+              </p>
+            </div>
+
+            <div class="ism-cover-card">
+              <img src="./cover.jpg" alt="Electrical Engineering and Semiconductor Design" class="ism-cover-img" referrerpolicy="no-referrer" data-fallback-title="Semiconductor Design">
+              <div class="ism-logo-row">
+                <div class="ism-logo-frame">
+                  <img src="./ism-logo.png" alt="Frisco ISD ISM Logo" referrerpolicy="no-referrer" data-fallback-title="ISM">
+                </div>
+                <div>
+                  <strong style="display: block; color: var(--text-primary); font-size: 0.95rem;">Topic of Study</strong>
+                  <span style="font-size: 0.86rem; color: var(--text-muted);">Semiconductor Design · Electrical Engineering</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="milestone-columns">
+            <div class="archive-item">
+              <h3>Original Work Milestones</h3>
+              <div class="milestone-list">
+                <div class="milestone-cell">
+                  <h4>Proposal</h4>
+                  <p>Self-calibrating MOSFET thermal health monitoring proposal in progress.</p>
+                </div>
+                <div class="milestone-cell">
+                  <h4>Original Work</h4>
+                  <p>Documentation posted across the Fall semester research cycle.</p>
+                </div>
+                <div class="milestone-cell">
+                  <h4>Set-up &amp; Completion</h4>
+                  <p>ESP32 + body-diode sensing bench and ML classification benchmarks.</p>
+                </div>
+                <div class="milestone-cell">
+                  <h4>Assessment</h4>
+                  <p>Coming soon upon completion.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="archive-item">
+              <h3>Final Product &amp; Mentorship</h3>
+              <div class="milestone-list">
+                <div class="milestone-cell">
+                  <h4>Mentor Photo &amp; Bio</h4>
+                  <p>Will be published once Spring mentorship confirmation is finalized.</p>
+                </div>
+                <div class="milestone-cell">
+                  <h4>Note of Gratitude</h4>
+                  <p>To be added upon mentorship confirmation.</p>
+                </div>
+                <div class="milestone-cell">
+                  <h4>Final Product Proposal</h4>
+                  <p>Documentation will be posted during the Spring mentorship semester.</p>
+                </div>
+                <div class="milestone-cell">
+                  <h4>Final Presentation</h4>
+                  <p>Culminating product showcase presented in May.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ON-PAGE PRINTABLE RÉSUMÉ -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">04. Curriculum Vitae</p>
+            <h2 class="section-title">Résumé</h2>
+            <p class="section-subtitle">
+              Formatted directly on the page for quick review, with one-click PDF export and a clean print stylesheet.
+            </p>
+          </div>
+          <div class="resume-toolbar">
+            <a href="https://docs.google.com/document/d/1Jn4t-Z8wJnMjGVhU5VwLE9uo9zRY_hyfdt6i4oxi90c/export?format=pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download PDF</a>
+            <button type="button" class="btn btn-secondary" onclick="window.print()">Print / Save as PDF</button>
+          </div>
+        </div>
+
+        <div class="resume-sheet">
+          <div class="resume-sheet-header">
+            <h3>Sushanth Donthula</h3>
+            <p>High School Student · sushanthdonthula29@gmail.com | 945-308-4477</p>
+          </div>
+
+          <div class="resume-section">
+            <div class="resume-section-title">EDUCATION</div>
+            <div class="resume-row">
+              <span class="resume-org">Lebanon Trail HS, Frisco, TX</span>
+              <span class="resume-date">August 2024 – Current</span>
+            </div>
+            <p><strong>Relevant Coursework:</strong> PLTW Principles of Engineering, AP Physics 1, AP Calculus, AP Physics C: Mechanics, AP Physics C: Electricity and Magnetism, Digital Electronics, AP Computer Science A, AP Environmental Science, AP Psychology, ISM, AP Seminar</p>
+          </div>
+
+          <div class="resume-section">
+            <div class="resume-section-title">EXPERIENCE</div>
+            <div class="resume-row">
+              <span class="resume-org">The New York Academy of Sciences — The Junior Academy</span>
+              <span class="resume-date">Sep 2026 – Nov 2026</span>
+            </div>
+            <div class="resume-role">Team Leader, Programming &amp; Systems Lead</div>
+            <ul>
+              <li>Built an auxiliary solar-powered retrofit (EcoRoute Transport) that cuts ethylene-driven produce spoilage inside refrigerated trailers.</li>
+              <li>Programmed a demand-aware Arduino/ESP32 controller in Tinkercad and modeled 24-hour winter energy budgets across a 700 Wp solar array and 2,560 Wh battery.</li>
+              <li>Mapped NREL solar irradiance and CDC social vulnerability data in QGIS along major U.S. freight routes, including the Hunts Point Produce Market.</li>
+            </ul>
+          </div>
+
+          <div class="resume-section">
+            <div class="resume-section-title">PROJECTS</div>
+            <div class="resume-row">
+              <span class="resume-org">Arduino Line-Following Autonomous Robot</span>
+              <span class="resume-date">December 2025</span>
+            </div>
+            <ul>
+              <li>Constructed a line-following robot using Arduino, object-oriented programming, 2D arrays, and basic mechatronics.</li>
+              <li>Earned 100+ Project-Based Learning hours.</li>
+            </ul>
+
+            <div class="resume-row">
+              <span class="resume-org">Wells Fargo Software Engineering Job Simulation (Forage)</span>
+              <span class="resume-date">March 2026</span>
+            </div>
+            <ul>
+              <li>Completed a 2-task software engineering certification simulation.</li>
+              <li>Developed data models using Miro for visual planning.</li>
+              <li>Created models in Java using the IntelliJ Java editor tool.</li>
+            </ul>
+          </div>
+
+          <div class="resume-section">
+            <div class="resume-section-title">LEADERSHIP &amp; COMMUNITY INVOLVEMENT</div>
+            <div class="resume-row">
+              <span class="resume-org">Frisco Public Library, Frisco Discovery Center &amp; Hanuman Temple, Frisco, TX</span>
+              <span class="resume-date">Aug 2024 – Current</span>
+            </div>
+            <div class="resume-role">Community Volunteer</div>
+            <ul>
+              <li>Volunteered 100+ hours across multiple locations.</li>
+              <li>Served in the Teen Advisory Board — manages and plans events for the library.</li>
+            </ul>
+
+            <div class="resume-row">
+              <span class="resume-org">National STEM Honor Society (NSTEM), Frisco, TX</span>
+              <span class="resume-date">Jan 2025 – Current</span>
+            </div>
+            <div class="resume-role">Member</div>
+            <ul>
+              <li>Participated in STEM initiatives and peer skill development.</li>
+              <li>Volunteered to tutor students regarding STEM-related subjects.</li>
+            </ul>
+          </div>
+
+          <div class="resume-section">
+            <div class="resume-section-title">SKILLS</div>
+            <p><strong>Tools &amp; Skills:</strong> Python, Java, PHP, HTML, AutoCAD Modeling, Miro, IntelliJ IDEA, Problem Solving, Logic Interpretation, Music, Data Analysis, Digital Literacy, Conflict Resolution, Chess, Prompting, Trilingual</p>
+            <p><strong>Languages:</strong> Hindi, Telugu, English</p>
+            <p><strong>Certifications:</strong> NASA Open Science Certification, Claude 101, Gemini AI Professional</p>
+          </div>
+
+          <div class="resume-section">
+            <div class="resume-section-title">HONORS AND AWARDS</div>
+            <p>District-level Chess Champion; Green belt in karate; Music Pandit Level 1 &amp; 2 passed with distinction; Distinction Award at the Veritas AI Hackathon along with a $750 scholarship at any of their programs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. QUIET CONTACT & EXTERNAL PORTFOLIOS FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-heading">Let’s connect</h2>
+          <p class="footer-note">
+            Open to informational interviews, semiconductor and electrical engineering mentorship, research collaborations, and STEM engineering opportunities.
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Direct Email</p>
+          <div class="contact-list">
+            <div class="contact-item">
+              <a href="mailto:sushanthdonthula29@gmail.com" class="contact-email-link">sushanthdonthula29@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy-email="sushanthdonthula29@gmail.com">Copy</button>
+            </div>
+            <div class="contact-item">
+              <a href="mailto:sushanth.donthula.768@k12.friscoisd.org" class="contact-email-link">sushanth.donthula.768@k12.friscoisd.org</a>
+              <button type="button" class="copy-btn" data-copy-email="sushanth.donthula.768@k12.friscoisd.org">Copy</button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Portfolios &amp; Documentation</p>
+          <div class="footer-links">
+            <a href="https://sites.google.com/view/retrofit-ecoroute-nyas-7419" target="_blank" rel="noopener noreferrer">NYAS Retrofit: EcoRoute ↗</a>
+            <a href="https://sites.google.com/k12.friscoisd.org/sushanth-donthula-portfolio" target="_blank" rel="noopener noreferrer">PLTW Engineering Portfolio ↗</a>
+            <a href="https://sites.google.com/d/11w6j264xaWa8BexU5oPVwMT7zfZ4aRUZ/p/12TCvz0B8myxrALjJ5OVn3ZZT4E3pI9M-/edit" target="_blank" rel="noopener noreferrer">Frisco ISD Google ISM Site ↗</a>
+            <a href="https://docs.google.com/document/d/1Jn4t-Z8wJnMjGVhU5VwLE9uo9zRY_hyfdt6i4oxi90c/export?format=pdf" target="_blank" rel="noopener noreferrer">Download Resume PDF ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Sushanth Donthula · Lebanon Trail High School, Frisco ISD</span>
+        <span>Built as pure static HTML, CSS &amp; JS for GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ACCESSIBLE PROJECT DETAIL MODAL -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div id="modal-meta" class="meta-line"></div>
+          <h3 id="modal-title" class="modal-title"></h3>
+        </div>
+        <button type="button" id="modal-close-btn" class="modal-close" aria-label="Close project specifications">✕</button>
+      </div>
+
+      <div class="modal-scroll">
+        <div id="modal-media" class="modal-media-frame"></div>
+
+        <div id="modal-specs" class="modal-specs-grid" aria-label="Technical specifications"></div>
+
+        <div class="modal-section">
+          <h4>Engineering Overview</h4>
+          <p id="modal-overview"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>Key Outcomes &amp; Technical Work</h4>
+          <ul id="modal-highlights" class="modal-list"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Engineering Reflection</h4>
+          <p id="modal-reflection"></p>
+        </div>
+
+        <div id="modal-actions" class="modal-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
